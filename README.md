@@ -18,7 +18,7 @@
 
 </div>
 
-![Summify home page](https://github.com/Stroller15/Summify/assets/84174011/739675f2-19db-4f11-a399-3998c70b57f2)
+![Summify home page: paste an article link and read a short summary](docs/screenshots/home.png)
 
 ## What it does
 
